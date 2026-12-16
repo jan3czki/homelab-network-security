@@ -1,0 +1,4 @@
+*.backup
+*sensitive*.rsc
+.DS_Store
+Thumbs.db
